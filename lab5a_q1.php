@@ -11,7 +11,7 @@
     $matric = "AI240183";
     $course = "Computer Science (Multimedia)";
     $year = "Year 3";
-    $address = "217, Jalan Anggerik 1, Bandar Amanjaya, 08000, Sungai Petani, Kedah";
+    $address = "Sungai Petani, Kedah";
 ?>
 
 <h2>Student Information</h2>
